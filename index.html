@@ -6,13 +6,13 @@
 <title>Oční Otrokovice – oční ordinace v Otrokovicích</title>
 <meta name="description" content="Oční ordinace v Otrokovicích. Přijímáme nové pacienty – dospělé i děti od 6 let. Preventivní prohlídky, řidičský průkaz, pracovnělékařské prohlídky, OCT.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 112 156'%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23172A2E' stroke-width='12'/%3E%3Ccircle cx='50' cy='94' r='40' fill='none' stroke='%23172A2E' stroke-width='12'/%3E%3Ccircle cx='50' cy='72' r='13' fill='%234A90E2'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --accent:#2D72C8; --accent-dark:#102A4C; --ink:#13233A; --muted:#4A5A70; --muted2:#56667C;
+  --accent:#2D72C8; --accent-dark:#102A4C; --ink:#091729; --muted:#4A5A70; --muted2:#56667C;
   --bg:#F7FAFD; --line:#E3EAF2; --mint:#E4F1EC; --mint-ink:#1C5E45; --sand:#EEF3F9;
 }
 *{box-sizing:border-box}
@@ -35,7 +35,7 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 header{position:sticky;top:0;z-index:20;background:rgba(247,250,253,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand span{font-weight:800;font-size:19px;line-height:1.02;letter-spacing:-.03em}
+.brand img{display:block;height:48px;width:auto}
 .brand:hover{color:var(--ink)}
 nav.main{display:flex;gap:26px;font-weight:600;font-size:15px}
 nav.main a{color:var(--ink);text-decoration:none}nav.main a:hover{color:var(--accent)}
@@ -180,6 +180,7 @@ footer{background:#0B1F3A;color:#B3C3D9;font-size:14px}
 }
 @media (max-width: 700px){
   .head-cta .btn{display:none}
+  .brand img{height:40px}
   .hero{padding-top:32px;padding-bottom:32px;min-height:0;gap:28px}
   .hero-bg{position:relative;height:260px;border-radius:0 0 0 0;order:2}
   .hero-wrap{display:flex;flex-direction:column}
@@ -203,14 +204,7 @@ footer{background:#0B1F3A;color:#B3C3D9;font-size:14px}
 <header>
   <div class="wrap head">
     <a class="brand" href="#top" aria-label="Oční Otrokovice – úvod">
-      <svg width="34" height="49" viewBox="-5 -5 110 154" aria-hidden="true">
-        <circle cx="50" cy="50" r="40" fill="none" stroke="#13233A" stroke-width="8"/>
-        <circle cx="50" cy="94" r="40" fill="none" stroke="#13233A" stroke-width="8"/>
-        <path d="M16.59 72 A40 40 0 0 0 83.41 72 A40 40 0 0 0 16.59 72 Z" fill="#fff" stroke="#13233A" stroke-width="8" stroke-linejoin="round"/>
-        <circle cx="50" cy="72" r="12.5" fill="#4A90E2"/>
-        <circle cx="50" cy="72" r="5.8" fill="#13233A"/>
-      </svg>
-      <span>Oční<br>Otrokovice</span>
+      <img src="img/logo.svg" alt="Oční Otrokovice" width="166" height="48">
     </a>
     <nav class="main" aria-label="Hlavní menu">
       <a href="#sluzby">Služby</a><a href="#cenik">Ceník</a><a href="#lekari">Lékaři</a><a href="#ordinace">Ordinace</a><a href="#jak-k-nam">Jak k&nbsp;nám</a>
@@ -220,7 +214,7 @@ footer{background:#0B1F3A;color:#B3C3D9;font-size:14px}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D72C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[telefon]</a>
       <a class="btn btn-primary" href="#objednat">Objednat se</a>
       <button class="burger" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mnav">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
       </button>
     </div>
   </div>
@@ -277,28 +271,28 @@ footer{background:#0B1F3A;color:#B3C3D9;font-size:14px}
   <p class="lead" style="margin:12px 0 0">U každé služby najdete, pro koho je, co si přinést a&nbsp;kdo ji platí.</p>
   <div class="grid-cards">
     <article class="card">
-      <div class="ico" style="background:#E4F1EC"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <div class="ico" style="background:#E4F1EC"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
       <h3>Preventivní prohlídka</h3>
       <p>Ostrost zraku, nitrooční tlak a&nbsp;sítnice. Doporučujeme jednou za 2 roky, po čtyřicítce každý rok.</p>
       <p class="bring"><strong>Přineste si:</strong> kartičku pojišťovny, brýle</p>
       <span class="tag free">Hradí pojišťovna</span>
     </article>
     <article class="card">
-      <div class="ico" style="background:#FFF1DA"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.3 3.4 9.5M14.4 11.3l6.2-1.8"/></svg></div>
+      <div class="ico" style="background:#FFF1DA"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.3 3.4 9.5M14.4 11.3l6.2-1.8"/></svg></div>
       <h3>Řidičský a&nbsp;zbrojní průkaz</h3>
       <p>Posudek o&nbsp;zdravotní způsobilosti – pro nové řidiče, profesionály, seniory i&nbsp;držitele zbrojního průkazu.</p>
       <p class="bring"><strong>Přineste si:</strong> občanský průkaz, brýle</p>
       <span class="tag paid">Přímá platba 500 Kč</span>
     </article>
     <article class="card">
-      <div class="ico" style="background:#EDE7F6"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+      <div class="ico" style="background:#EDE7F6"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
       <h3>Pro zaměstnavatele</h3>
       <p>Vstupní a&nbsp;periodické prohlídky na žádost zaměstnavatele nebo závodního lékaře.</p>
       <p class="bring"><strong>Přineste si:</strong> žádanku od zaměstnavatele</p>
       <span class="tag paid">Přímá platba 1 000 Kč</span>
     </article>
     <article class="card">
-      <div class="ico" style="background:#FDE8E4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.2 1.8 3.5 1.8 3.5-1.8 3.5-1.8"/><circle cx="9" cy="10" r=".9" fill="#13233A"/><circle cx="15" cy="10" r=".9" fill="#13233A"/></svg></div>
+      <div class="ico" style="background:#FDE8E4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.2 1.8 3.5 1.8 3.5-1.8 3.5-1.8"/><circle cx="9" cy="10" r=".9" fill="#091729"/><circle cx="15" cy="10" r=".9" fill="#091729"/></svg></div>
       <h3>Děti od 6 let</h3>
       <p>Vyšetření zraku školáků, kontrola šilhání a&nbsp;předpis prvních brýlí.</p>
       <p class="bring"><strong>Přineste si:</strong> kartičku pojišťovny dítěte</p>
@@ -349,7 +343,7 @@ footer{background:#0B1F3A;color:#B3C3D9;font-size:14px}
     <p class="eyebrow">Ceník</p>
     <h2>Co hradí pojišťovna a&nbsp;co ne</h2>
     <p style="font-size:17px;color:var(--muted);margin:16px 0 22px">Běžná vyšetření při obtížích a&nbsp;preventivní prohlídky hradí zdravotní pojišťovna. Platíte jen výkony v&nbsp;tomto ceníku.</p>
-    <div class="paybox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Hotově i&nbsp;kartou · platnost od 1. 7. 2026</div>
+    <div class="paybox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#091729" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Hotově i&nbsp;kartou · platnost od 1. 7. 2026</div>
   </div>
   <div class="r">
     <div class="price-row"><span>Komplexní oční vyšetření včetně OCT (samoplátce)</span><span class="fill"></span><b>2 000 Kč</b></div>
